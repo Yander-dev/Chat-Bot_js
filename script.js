@@ -33,7 +33,7 @@ form.addEventListener("submit", async function (event) {
 
 async function getAIResponse(userText) {
   try {
-    const response = await fetch("/api/chat", {
+    const response = await fetch("https://chat-bot-oxznv9nhp-abdos-projects-e8fd4da4.vercel.app/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ message: userText }),
