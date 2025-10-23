@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Bot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+    <!-- الحاوية الرئيسية كلها -->
+    <div class="chat-container" role="application" aria-label="Chat bot">
+        <header class="chat-header">بوت تجريبي</header>
+
+    <!-- هنا هنحط كل الرسائل ديناميكياً عن طريق الجافاسكربت -->
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+    <!-- فورم بسيط: لما المستخدم يضغط إرسال هنمسك الحدث في الجافاسكربت -->
+        <form id="chat-form" class="input-area" autocomplete="off">
+            <input id="user-input" type="text" placeholder="اكتب رسالة..." />
+            <button type="submit">إرسال</button>
+        </form>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
